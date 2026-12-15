@@ -1,4 +1,4 @@
-# PlacidWay Daily Facebook Post Automation
+# Daily content pipeline Automation
 
 An n8n workflow that turns publicly available PlacidWay articles into one on-brand Facebook post per day, without anyone copying and pasting. It reads the site's sitemap, picks an article that has not been used before, drafts a post with an LLM, checks the draft with two layers of guardrails, and then either sends it to a human reviewer (approval mode) or publishes it to a test Facebook Page. Every run is logged, failures trigger an alert, and no URL is ever posted twice.
 
